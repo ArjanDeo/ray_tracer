@@ -1,0 +1,17 @@
+# Rust build output
+/target
+
+# rustfmt backups
+**/*.rs.bk
+
+# MSVC debug symbols
+*.pdb
+
+# cargo-mutants output
+**/mutants.out*/
+
+## User VS Code settings
+.vscode
+
+## Raytracer PPM Image output
+**/*.ppm
